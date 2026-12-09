@@ -1,0 +1,10 @@
+.jupyter/
+.local/
+.npm/
+.ipython/
+.config/
+__pycache__/
+*.pyc
+*.pkl
+.env
+.ipynb_checkpoints/
